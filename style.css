@@ -1,0 +1,571 @@
+
+/* ===== Font Styling ===== */
+
+
+@font-face {
+    font-family: "Dumb3" ;
+    src: url(fonts/3dumbfontfacekit/3dumbwebfont.woff);
+}
+
+@font-face {
+    font-family: "Dumb2" ;
+    src: url(fonts/2dumbfontfacekit/2dumbwebfont.woff);
+}
+
+@font-face {
+    font-family: "Anagram" ;
+    src: url(fonts/anagramfontfacekit/anagramwebfont.woff);
+}
+
+
+
+body {
+
+font-family: "Dumb3" ,cursive ;
+font-size: 25px;
+font-weight: 300;
+color: rgb(171, 43, 226);
+letter-spacing: normal;
+line-height: 10px;
+font-style: italic;
+
+
+}
+
+
+
+.p {
+
+font-family: "Dumb3" ,cursive ;
+font-size: 25px;
+font-weight: 500;
+color: blueviolet;
+letter-spacing: normal;
+line-height: 10px;
+font-style: italic;
+text-align: center;
+}
+
+
+.welcome {
+
+font-family: "Dumb2" ,cursive ;
+font-size: 11px;
+font-weight: 200;
+color: blueviolet;
+letter-spacing: normal;
+line-height: 1px;
+font-style: italic;
+text-align: right;
+font-variant: small-caps;
+
+}
+
+
+.header {
+
+font-family: "Dumb2" ,cursive ;
+font-size: 20px;
+font-weight: 700;
+color: rgb(17, 0, 255);
+letter-spacing: normal;
+line-height: 30px;
+font-style: italic;
+text-align: right;
+}
+
+
+.welcome2  {
+
+font-family: "Dumb2" ,cursive ;
+font-size: 20px;
+font-weight: 100;
+color: rgb(134, 5, 115);
+letter-spacing: normal;
+line-height: 1px;
+font-style: italic;
+text-align: center;
+
+
+}
+
+#text {
+
+font-family: "Dumb2" ,cursive ;
+font-size: 30px;
+font-weight: 400;
+color: rgb(72, 4, 91);
+letter-spacing: normal;
+line-height: 1px;
+font-style: italic;
+text-align: right;
+font-variant: small-caps;
+
+}
+
+
+.contact-feedback {
+
+font-family: "Anagram" ,cursive ;
+letter-spacing: 1px;
+font-size: 21px;
+font-weight: 399;
+color: rgb(142, 1, 116);
+line-height: 1px;
+font-style:oblique;
+background-color: rgb(254, 223, 255);
+text-align: right;
+font-variant: inherit;
+}
+
+
+.sections {
+
+font-family: "Anagram" ,cursive ;
+letter-spacing: 1px;
+font-size: 21px;
+font-weight: normal;
+color: rgb(35, 19, 215);
+line-height: 1px;
+font-style:inherit;
+text-align: left;
+font-variant: small-caps;
+}
+
+.order {
+
+font-family: "Anagram" ,cursive ;
+letter-spacing: 1px;
+font-size: 21px;
+font-weight: 400;
+color: blueviolet;
+line-height: 1px;
+font-style: italic;
+text-align: right;
+}
+
+
+.all4 {
+
+font-family: "Anagram" ,cursive ;
+letter-spacing: 1px;
+font-size: 21px;
+font-weight: 600;
+color: rgb(187, 51, 162);
+line-height: 1px;
+font-style: italic;
+margin-top: 70px;
+background-color: antiquewhite;
+text-align:left;
+font-variant: initial;
+}
+
+
+.span {
+
+    font-size: larger;
+    color: rgb(113, 6, 77);
+
+}
+
+
+
+/* ===== Header and Navigation ===== */
+
+header {
+
+display: flex;
+justify-content: space-between;
+align-items: center;
+background-color: rgb(255, 224, 246);
+
+
+}
+
+nav ul {
+
+display: flex;
+gap: 17px;
+
+}
+
+nav li {
+
+display: flex;
+gap: 15px;
+margin-top: 15px;
+
+}
+
+/* ===== Banner and welcome ===== */
+
+
+
+#banner  {
+
+margin-right: 400px;
+margin-top: 150px;
+position: absolute;
+}
+
+
+.welcome {
+
+position: absolute;
+margin-right: 800px;
+margin-top: 480px;
+
+
+
+}
+
+
+/* ===== Grid ===== */
+
+#gridcontainer {
+
+display: grid;
+grid-template-columns: 600px 600px 600px ;
+gap: 10px; 
+
+}
+
+
+.griditem {
+
+background: pink;
+padding: 20px;
+
+}
+
+/* ===== Flexbox ===== */
+
+#navigation a:link {
+
+color: lab(71.89% 55.19 -20.59);
+background-color: rgb(248, 255, 200);
+
+
+}
+
+
+#navigation a:visited {
+
+color: lab(55.31% 93.84 -69.17);
+background-color: rgb(248, 248, 246);
+
+
+}
+
+
+
+#navigation a:hover {
+
+color: rgb(255, 135, 215);
+background-color: rgb(248, 255, 200);
+font-style: oblique;
+text-decoration: underline;
+
+}
+
+
+#navigation a:focus {
+
+color: rgb(135, 255, 213);
+background-color: rgb(45, 12, 255);
+
+}
+
+
+#navigation a:active {
+
+color: rgb(169, 0, 253);
+background-color: rgb(255, 194, 230);
+
+}
+
+
+.sections a:link {
+
+color: lab(71.89% 55.19 -20.59);
+background-color: rgb(248, 255, 200);
+
+
+}
+
+
+.sections a:visited {
+
+color: lab(56.25% 88.12 -18.84);
+background-color: rgb(248, 248, 246);
+
+
+}
+
+
+
+.sections a:hover {
+
+color: rgb(255, 135, 215);
+background-color: rgb(248, 255, 200);
+font-style: oblique;
+text-decoration: underline;
+
+}
+
+
+.sections a:focus {
+
+color: rgb(135, 255, 213);
+background-color: rgb(45, 12, 255);
+
+}
+
+
+.sections a:active {
+
+color: rgb(169, 0, 253);
+background-color: rgb(255, 194, 230);
+
+}
+
+
+
+
+
+.order a:link {
+
+color: lab(71.89% 55.19 -20.59);
+background-color: rgb(248, 255, 200);
+
+
+}
+
+
+.order a:visited {
+
+color: lab(38.9% 82.04 -96.7);
+background-color: rgb(248, 248, 246);
+
+
+}
+
+
+
+.order a:hover {
+
+color: rgb(255, 135, 215);
+background-color: rgb(248, 255, 200);
+font-style: oblique;
+text-decoration: underline;
+
+}
+
+
+.order a:focus {
+
+color: rgb(135, 255, 213);
+background-color: rgb(45, 12, 255);
+
+}
+
+
+.order a:active {
+
+color: rgb(169, 0, 253);
+background-color: rgb(255, 194, 230);
+
+}
+
+/* ===== Logo and main ===== */
+
+.logo {
+
+align-items: center;
+position: absolute;
+margin-left: 770px;
+
+
+
+}
+
+
+.sections {
+
+margin-top: 100px;
+
+
+}
+
+
+
+.main {
+
+margin-top: 60px;
+
+}
+
+.bigpicture {
+
+margin-top: 100px;
+
+
+}
+
+
+#womenwithworm {
+
+margin-left: 862px;
+padding-top: 1010px;
+position: absolute;
+
+}
+
+/* ===== Button ===== */
+
+button:hover {
+
+background: pink;
+color: aliceblue;
+
+}
+
+
+
+button:focus {
+
+background: rgb(149, 0, 255);
+color: rgb(255, 215, 254);
+font-style: oblique;
+}
+
+button:active {
+
+background: rgb(149, 0, 255);
+color: rgb(255, 215, 254);
+font-style: oblique;
+}
+
+button {
+
+color: rgb(255, 34, 204);
+background-color: rgb(251, 255, 190);
+font-style: oblique;
+}
+
+
+
+
+/* ===== Features for grid ===== */
+
+.items1 {
+
+display: flex;
+grid-template-columns: 450px 450px 450px;
+grid-template-rows: 100px 100px 100px;
+gap: 10px;
+justify-items: center;
+
+
+
+}
+
+.items2 {
+
+display: flex;
+grid-template-columns: 450px 450px 450px;
+grid-template-rows: 100px 100px 100px;
+gap: 10px;
+justify-items: center;
+}
+
+
+.items3 {
+
+display: grid;
+grid-template-columns: 450px 450px 450px;
+grid-template-rows: 100px 100px 100px;
+gap: 10px;
+justify-items: center;
+
+
+}
+
+
+.items4 {
+
+display: grid;
+grid-template-columns: 450px 450px 450px;
+grid-template-rows: 100px 100px 100px;
+gap: 10px;
+justify-items: center;
+
+
+}
+
+
+
+
+/* ===== Forms ===== */
+
+.order-form {
+
+display:flex;
+flex-direction: column;
+gap: 15px;
+max-width: 500px;
+margin: 30px 0;
+padding: 25px;
+background-color: rgb(207, 156, 255);
+border-radius: 15px;
+border: 3px solid rgb(230, 0, 255);
+font-style: oblique;
+color: rgb(0, 0, 0);
+text-shadow:  1px 1px 2px black;
+margin-top: 130px;
+
+
+}
+
+
+.feedback-form {
+
+display:flex;
+flex-direction: column;
+gap: 15px;
+max-width: 500px;
+margin: 30px 0;
+padding: 25px;
+background-color: rgb(255, 229, 246);
+border-radius: 15px;
+border: 3px solid rgb(98, 236, 180);
+
+}
+
+/* ===== Body and Footer ===== */
+
+body {
+
+background-color: rgb(255, 255, 227);
+
+
+}
+
+
+
+footer {
+
+background-color: rgb(244, 230, 255);
+
+}
+
+/* ===== Side by side elements in Homepage ===== */
+
+.contact-feedback {
+
+display: flex;
+gap: 20px;
+
+}
+
+
